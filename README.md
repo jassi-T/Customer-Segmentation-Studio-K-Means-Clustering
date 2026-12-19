@@ -119,6 +119,6 @@ The clustering model uses **annual income (₹ lakh)** and **spending score**. O
 ---
 | Live Demo |
 |---|
-| [Open the Streamlit App](YOUR_STREAMLIT_APP_URL) 
+| [Open the Streamlit App](https://customer-segmentation-studio-k-means-clustering-nnbxzq59qkc4fe.streamlit.app/) 
 
 *Built as an unsupervised machine learning project using K-Means clustering.*
