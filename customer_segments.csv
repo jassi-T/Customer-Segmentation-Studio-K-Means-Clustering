@@ -1,0 +1,304 @@
+customer_id,gender,age,annual_income_lakh,spending_score,visits_per_month,city
+C1001,Male,25,2.5 LPA,77,7,Mumbai
+C1002,Female,30,19.4,83,7,Jaipur
+C1003,Male,49,23.0,74,6,Pune
+C1004,Female,58,26.1,21,1,Delhi
+C1005,Male,35 yrs,3.1,32,1,Mumbai
+C1006,Male,31,10.7,53,3,Jaipur
+C1007,Male,34,18.9,96,7,Pune
+C1008,Male,36,16.0,81,7,delhi
+C1009,Male,42,4.4,19,2,Jaipur
+C1010,Female,37,11.3 LPA,55,3,Delhi
+C1011,male,30,4.9,8,3,Delhi
+C1012,Male,31,10.0,46,4,Mumbai
+C1013,Male,43,18.2,11,2,Mumbai
+C1014,Male,18,7.5,79,8,Jaipur
+C1015,Female,18,6.0,73,7,Mumbai
+C1016,Male,27 yrs,,46,6,Jaipur
+C1017,Male,41,20.0,23,1,Pune
+C1018,Male,39,18.0,66,6,MUMBAI
+C1019,Female,38,9.6 LPA,60,1,Pune
+C1020,Female,35,5.1,81,6,Delhi
+C1021,F,25,4.5,72,7,Pune
+C1022,Female,44,20.8,82,8,Mumbai
+C1023,Female,30,17.7,85,6,Jaipur
+C1024,Male,44,9.1,50,5,Jaipur
+C1025,Female,39,8.1,61,4,Mumbai
+C1026,Male,23,22.3,90,6,Mumbai
+C1027,Female,21 yrs,4.1,70,4,Jaipur
+C1028,Male,33,6.7 LPA,79,5,Pune 
+C1029,Male,29,17.1,71,6,Jaipur
+C1030,Female,27,3.4,20,2,Pune
+C1031,M,43,18.0,22,3,Jaipur
+C1032,Male,39,19.0,85,6,Delhi
+C1033,Female,23,4.4,71,6,Mumbai
+C1034,Female,51,5.1,150,3,Pune
+C1035,Male,29,22.0,74,9,Jaipur
+C1036,Female,39,18.7,9,2,Jaipur
+C1037,Male,39,8.6 LPA,58,7,Delhi
+C1038,Female,33 yrs,18.6,79,5,jaipur
+C1039,Male,56,8.7,47,3,Mumbai
+C1040,Male,39,12.9,50,6,Jaipur
+C1041,FEMALE,23,11.6,49,5,Delhi
+C1042,Female,38,10.8,49,3,Mumbai
+C1043,Male,45,18.1,15,3,Jaipur
+C1044,Male,32,19.3,69,7,Pune
+C1045,Male,44,9.4,47,6,Delhi
+C1046,Male,45,8.9 LPA,44,4,Mumbai
+C1047,Female,51,3.9,20,0,Pune
+C1048,Female,41,2.9,14,3,Delhi 
+C1049,Female,36 yrs,10.1,56,5,Pune
+C1050,Male,26,21.0,80,8,Jaipur
+C1051,female ,22,4.3,72,6,Delhi
+C1052,Male,22,2.4,77,5,Delhi
+C1053,Female,33,5.2,91,6,Jaipur
+C1054,Male,29,17.9,80,5,Mumbai
+C1055,Male,18,3.9 LPA,82,6,Jaipur
+C1056,Female,39,4.4,22,5,Jaipur
+C1057,Male,44,11.0,51,6,Delhi
+C1058,Female,53,4.7,23,1,Mumbai
+C1059,Male,35,3.5,7,0,Pune
+C1060,Female,26 yrs,2.2,69,7,Delhi
+C1061,Male ,31,5.8,76,7,Jaipur
+C1062,Female,18,6.4,88,7,Pune
+C1063,Female,31,3.5,19,4,Mumbai
+C1064,Female,29,9.6 LPA,51,1,Jaipur
+C1065,Male,36,11.8,51,4,Jaipur
+C1066,Male,18,5.2,92,6,Jaipur
+C1067,Male,39,14.1,86,6,Mumbai
+C1068,Male,40,3.4,29,2,Delhi
+C1069,Male,46,3.1,27,2,Jaipur
+C1070,Female,43,4.0,14,0,Delhi
+C1071,Male,22 yrs,4.8,88,4,Jaipur
+C1072,Male,40,3.9,6,1,Pune
+C1073,Female,44,11.2 LPA,46,4,Mumbai
+C1074,Male,23,9.8,40,3,Pune
+C1075,Female,31,11.1,45,2,Delhi
+C1076,Male,43,15.8,9,1,Delhi
+C1077,Male,47,22.9,13,2,Mumbai
+C1078,Female,47,21.7,7,3,Pune
+C1079,Male,30,19.9,72,6,Mumbai
+C1080,Female,21,19.9,85,8,Delhi
+C1081,Female,51,4.5,26,4,Delhi
+C1082,Female,31 yrs,8.3 LPA,53,3,Jaipur
+C1083,Male,37,11.0,49,3,Delhi
+C1084,Male,34,10.6,50,3,Delhi
+C1085,Female,42,3.6,18,4,Jaipur
+C1086,Female,39,20.0,81,8,Pune
+C1087,Male,40,19.1,77,7,Pune
+C1088,Female,58,17.7,1,5,Delhi
+C1089,Female,21,3.5,65,5,Mumbai
+C1090,Female,40,11.2,40,4,Pune
+C1091,Male,51,15.5 LPA,12,1,Mumbai
+C1092,Female,26,4.5,92,5,Pune
+C1093,Male,51 yrs,12.9,55,3,Mumbai
+C1094,Female,43,17.0,20,2,Jaipur
+C1095,Female,40,12.0,42,5,Delhi
+C1096,Male,42,,20,2,Jaipur
+C1097,Female,41,20.4,84,8,Jaipur
+C1098,Male,56,22.3,19,0,Jaipur
+C1099,Female,50,2.2,5,2,Pune
+C1100,Female,49,22.0 LPA,84,7,Jaipur
+C1101,Female,26,19.8,82,7,Jaipur
+C1102,Female,26,18.7,77,7,Jaipur
+C1103,Male,29,3.3,69,6,Mumbai
+C1104,Female,39 yrs,19.0,3,0,Pune
+C1105,Male,39,18.7,76,5,Jaipur
+C1106,Male,38,3.3,13,1,Jaipur
+C1107,Female,18,3.6,85,5,Pune
+C1108,Female,34,21.3,84,7,Delhi
+C1109,Female,50,20.6 LPA,13,0,Pune
+C1110,Male,49,21.2,14,1,Delhi
+C1111,Male,35,9.4,44,1,Delhi
+C1112,Female,43,2.6,22,2,Delhi
+C1113,Female,24,20.1,75,7,Delhi
+C1114,Female,27,12.2,49,1,Jaipur
+C1115,Female,39 yrs,15.5,29,1,Delhi
+C1116,Female,18,10.3,54,5,Jaipur
+C1117,Female,48,3.4,19,1,Delhi
+C1118,Male,18,5.0 LPA,78,5,Pune
+C1119,Male,27,6.7,85,6,Mumbai
+C1120,Male,59,18.6,10,0,Delhi
+C1121,Male,36,9.8,58,5,Pune
+C1122,Male,35,7.5,53,3,Mumbai
+C1123,Male,29,19.4,81,7,Jaipur
+C1124,Female,55,12.2,49,5,Delhi
+C1125,Male,36,4.1,24,2,Pune
+C1126,Male,41 yrs,19.0,17,5,Jaipur
+C1127,Male,26,11.3 LPA,52,4,Delhi
+C1128,Female,38,14.9,19,3,Jaipur
+C1129,Female,41,4.1,12,1,Pune
+C1130,Female,18,4.4,87,4,Delhi
+C1131,Male,34,11.7,54,6,Mumbai
+C1132,Female,36,23.1,90,9,Pune
+C1133,Female,42,9.9,53,3,Delhi
+C1134,Male,36,2.1,-5,1,Jaipur
+C1135,Male,24,2.6,78,5,Delhi
+C1136,Male,43,20.8 LPA,20,4,Mumbai
+C1137,Female,51 yrs,5.3,11,1,Mumbai
+C1138,Female,38,11.6,50,6,Mumbai
+C1139,Male,44,3.5,28,3,Pune
+C1140,Male,37,18.4,85,9,Mumbai
+C1141,Female,27,25.3,98,5,Jaipur
+C1142,Female,42,20.1,12,1,Jaipur
+C1143,Male,38,5.2,21,2,Pune
+C1144,Male,31,4.9,72,5,Delhi
+C1145,Female,45,11.1 LPA,52,5,Jaipur
+C1146,Male,19,3.3,87,5,Jaipur
+C1147,Male,37,8.5,47,7,Mumbai
+C1148,Female,34 yrs,6.7,40,3,Jaipur
+C1149,Male,37,8.9,54,3,Mumbai
+C1150,Female,30,18.6,87,6,Jaipur
+C1151,Male,23,3.9,73,6,Mumbai
+C1152,Male,26,10.0,49,3,Delhi
+C1153,Female,39,13.6,61,4,Pune
+C1154,Male,45,14.1 LPA,50,2,Delhi
+C1155,Female,43,10.4,53,5,Jaipur
+C1156,Female,57,16.0,17,2,Pune
+C1157,Male,57,16.9,22,2,Delhi
+C1158,Male,33,8.5,59,4,Pune
+C1159,Male,37 yrs,12.1,64,4,Mumbai
+C1160,Female,43,14.3,80,7,Delhi
+C1161,Male,31,15.8,92,4,Pune
+C1162,Female,26,4.1,80,6,Pune
+C1163,Male,37,17.6 LPA,24,2,Mumbai
+C1164,Male,23,23.4,84,5,Pune
+C1165,Female,40,10.2,58,2,Delhi
+C1166,Female,39,14.4,82,6,Jaipur
+C1167,Male,18,3.4,86,7,Pune
+C1168,Female,41,23.6,29,4,Jaipur
+C1169,Female,18,3.0,65,8,Mumbai
+C1170,Female,51 yrs,10.6,52,6,Jaipur
+C1171,Female,60,19.6,16,0,Delhi
+C1172,Male,59,21.5 LPA,16,3,Pune
+C1173,Male,30,12.5,50,3,Pune
+C1174,Male,22,2.7,72,8,Pune
+C1175,Male,21,15.5,75,4,Delhi
+C1176,Male,31,,68,7,Pune
+C1177,Female,42,12.4,38,3,Mumbai
+C1178,Female,44,8.8,48,5,Delhi
+C1179,Female,50,15.7,11,3,Pune
+C1180,Male,45,2.7,21,4,Jaipur
+C1181,Female,38 yrs,8.1 LPA,46,4,Mumbai
+C1182,Male,48,3.2,28,0,Mumbai
+C1183,Female,44,3.7,19,1,Jaipur
+C1184,Female,34,18.1,77,7,Jaipur
+C1185,Male,34,5.2,80,5,Jaipur
+C1186,Female,28,3.2,66,6,Jaipur
+C1187,Male,47,5.5,10,2,Jaipur
+C1188,Male,64,17.5,20,0,Mumbai
+C1189,Male,38,12.4,47,3,Pune
+C1190,Male,27,11.7 LPA,45,4,Mumbai
+C1191,Male,48,2.9,19,2,Jaipur
+C1192,Female,23 yrs,5.5,77,6,Pune
+C1193,Male,44,15.5,17,1,Delhi
+C1194,Male,30,17.8,78,7,Jaipur
+C1195,Male,45,10.9,56,6,Pune
+C1196,Female,49,22.1,25,2,Pune
+C1197,Female,52,24.3,25,2,Delhi
+C1198,Male,38,18.7,88,9,Jaipur
+C1199,Female,34,10.3 LPA,52,6,Jaipur
+C1200,Male,54,3.4,22,2,Pune
+C1201,Male,49,7.0,43,5,Pune
+C1202,Male,36,10.7,49,3,Pune
+C1203,Female,29 yrs,9.6,50,3,Delhi
+C1204,Male,26,11.5,50,4,Pune
+C1205,Female,44,16.3,32,1,Mumbai
+C1206,Female,35,4.4,8,0,Delhi
+C1207,Female,29,19.8,86,9,Delhi
+C1208,Female,38,2.2 LPA,24,2,Pune
+C1209,Male,25,5.2,96,6,Jaipur
+C1210,Male,22,3.1,81,5,Jaipur
+C1211,Female,32,17.5,86,7,Mumbai
+C1212,Male,33,10.0,54,5,Delhi
+C1213,Female,59,21.9,16,4,Pune
+C1214,Male,39 yrs,17.9,77,8,Jaipur
+C1215,Female,44,4.7,30,1,Jaipur
+C1216,Female,29,5.0,59,6,Jaipur
+C1217,Female,35,12.2 LPA,58,3,Pune
+C1218,Male,41,19.6,81,8,Delhi
+C1219,Female,51,4.1,16,5,Delhi
+C1220,Male,35,20.1,75,7,Jaipur
+C1221,Female,52,20.0,1,1,Mumbai
+C1222,Female,53,3.8,27,2,Delhi
+C1223,Male,50,5.0,17,4,Jaipur
+C1224,Female,19,3.6,80,5,Mumbai
+C1225,Female,24 yrs,3.2,78,6,Pune
+C1226,Female,48,20.0 LPA,14,2,Delhi
+C1227,Female,46,4.5,19,2,Pune
+C1228,Female,24,5.7,73,6,Jaipur
+C1229,Female,31,22.8,87,5,Pune
+C1230,Male,28,12.4,50,6,Mumbai
+C1231,Male,40,20.0,16,2,Pune
+C1232,Female,24,4.8,78,6,Jaipur
+C1233,Male,43,21.2,22,0,Pune
+C1234,Male,44,9.4,49,7,Mumbai
+C1235,Female,48,17.8 LPA,81,7,Jaipur
+C1236,Female,22 yrs,5.2,80,5,Pune
+C1237,Male,41,4.7,18,2,Pune
+C1238,Male,43,10.0,45,5,Delhi
+C1239,Male,47,4.1,13,2,Mumbai
+C1240,Male,45,4.9,24,2,Delhi
+C1241,Female,36,20.2,12,2,Mumbai
+C1242,Female,42,9.3,52,4,Delhi
+C1243,Male,50,3.9,21,2,Pune
+C1244,Male,40,13.4 LPA,49,2,Jaipur
+C1245,Female,58,20.3,20,0,Mumbai
+C1246,Female,34,14.0,62,5,Pune
+C1247,Male,23 yrs,19.9,76,7,Mumbai
+C1248,Male,25,4.5,81,6,Jaipur
+C1249,Male,33,11.0,55,4,Jaipur
+C1250,Male,39,4.8,74,4,Mumbai
+C1251,Male,49,3.6,27,2,Jaipur
+C1252,Male,31,22.3,89,7,Mumbai
+C1253,Female,47,27.4 LPA,13,4,Jaipur
+C1254,Male,37,6.9,55,4,Mumbai
+C1255,Female,25,5.0,77,7,Pune
+C1256,Male,33,,34,6,Delhi
+C1257,Female,33,17.6,78,8,Delhi
+C1258,Male,18 yrs,5.1,71,7,Mumbai
+C1259,Male,35,18.5,80,5,Mumbai
+C1260,Female,29,9.2,53,5,Delhi
+C1261,Female,45,5.5,17,1,Jaipur
+C1262,Female,27,11.5 LPA,58,5,Pune
+C1263,Female,50,17.9,3,2,Jaipur
+C1264,Female,25,10.0,50,4,Delhi
+C1265,Male,49,20.7,13,3,Pune
+C1266,Female,66,21.5,27,3,Mumbai
+C1267,Female,34,6.7,56,5,Delhi
+C1268,Female,33,11.5,45,4,Pune
+C1269,Male,53 yrs,9.0,56,4,Mumbai
+C1270,Male,47,3.7,14,1,Pune
+C1271,Female,44,2.5 LPA,32,4,Jaipur
+C1272,Male,41,3.9,14,1,Pune
+C1273,Female,43,17.3,87,5,Mumbai
+C1274,Male,44,1.6,15,0,Jaipur
+C1275,Female,38,4.2,36,1,Pune
+C1276,Female,43,11.0,51,6,Delhi
+C1277,Female,32,4.8,20,2,Mumbai
+C1278,Male,32,13.1,52,6,Delhi
+C1279,Male,44,5.0,16,2,Mumbai
+C1280,Female,66 yrs,21.9 LPA,18,2,Jaipur
+C1281,Male,36,9.5,52,4,Jaipur
+C1282,Female,18,2.6,72,4,Mumbai
+C1283,Male,39,10.8,49,3,Mumbai
+C1284,Male,18,4.6,92,7,Delhi
+C1285,Female,41,11.4,47,5,Mumbai
+C1286,Male,50,22.5,29,2,Delhi
+C1287,Female,37,10.4,48,4,Mumbai
+C1288,Male,50,4.1,9,4,Pune
+C1289,Male,18,3.2 LPA,74,5,Jaipur
+C1290,Female,34,9.4,38,4,Delhi
+C1291,Female,45 yrs,11.2,48,4,Mumbai
+C1292,Female,36,11.8,39,3,Jaipur
+C1293,Male,36,7.3,47,5,Delhi
+C1294,Male,38,18.3,79,8,Delhi
+C1295,Male,27,11.0,49,4,Delhi
+C1296,Male,59,13.4,36,1,Delhi
+C1297,Female,47,21.5,24,4,Mumbai
+C1298,Female,42,11.0 LPA,44,4,Pune
+C1299,Female,38,19.1,76,9,Delhi
+C1300,Female,36,11.5,55,3,Mumbai
+C1006,Male,31,10.7,53,3,Jaipur
+C1067,Male,39,14.1,86,6,Mumbai
+C1121,Male,36,9.8,58,5,Pune
