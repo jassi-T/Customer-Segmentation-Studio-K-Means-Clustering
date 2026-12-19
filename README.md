@@ -114,7 +114,6 @@ The clustering model uses **annual income (₹ lakh)** and **spending score**. O
 
 ## 👤 Author
 
-**Your Name**
 Harpreet Singh
 ---
 | Live Demo |
